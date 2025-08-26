@@ -1,0 +1,31 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Northwind (SQLite)",
+            "database": "${workspaceFolder:northwind-analysis}/sqlite/data/northwind.db"
+        }
+    ],
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#442850",
+        "activityBar.background": "#442850",
+        "activityBar.foreground": "#e7e7e7",
+        "activityBar.inactiveForeground": "#e7e7e799",
+        "activityBarBadge.background": "#7f6c40",
+        "activityBarBadge.foreground": "#e7e7e7",
+        "commandCenter.border": "#e7e7e799",
+        "sash.hoverBorder": "#442850",
+        "statusBar.background": "#27172e",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#442850",
+        "statusBarItem.remoteBackground": "#27172e",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#27172e",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#27172e99",
+        "titleBar.inactiveForeground": "#e7e7e799"
+    },
+    "peacock.color": "#27172E"
+}
